@@ -1,0 +1,13 @@
+{
+  "name": "todo-scan",
+  "version": "1.0.0",
+  "description": "Scan a codebase for TODO, FIXME, and HACK comments.",
+  "type": "module",
+  "bin": { "todo-scan": "./bin/todo-scan.js" },
+  "main": "./src/index.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["todo","scan","cli"],
+  "author": "23wl",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
